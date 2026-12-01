@@ -1,10 +1,8 @@
 
 # **Maria Clara Pereira**
-## Data Analyst \| Business Intelligence
+### Data Analyst \| Business Intelligence
 
 Transformando dados em informações para apoiar decisões.
-
-------------------------------------------------------------------------
 
 ## 👩‍💻 Sobre mim
 
@@ -14,12 +12,9 @@ Atualmente, estou desenvolvendo projetos envolvendo análise, tratamento, visual
 
 ## 🛠️ Tecnologias e ferramentas
 
--   **Python** <img src="https://img.icons8.com/?size=100&id=13441&format=png&color=000000" height="40" alt="python logo"  />
-  <img width="12" />
--   **SQL** <img src="https://img.icons8.com/?size=100&id=J6KcaRLsTgpZ&format=png&color=000000" height="40" alt="sql logo"  />
-  <img width="12" />
--   **Power BI** <img src="https://img.icons8.com/?size=100&id=3sGOUDo9nJ4k&format=png&color=000000" height="40" alt="powerbi logo"  />
-  <img width="12" />
+-   **Python** 
+-   **SQL** 
+-   **Power BI** 
 -   **Excel** 
 -   **Git**
 -   **GitHub**
