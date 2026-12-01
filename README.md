@@ -1,6 +1,6 @@
 
 # **Maria Clara Pereira**
-### Data Analyst \| Business Intelligence
+## Data Analyst \| Business Intelligence
 
 Transformando dados em informações para apoiar decisões.
 
